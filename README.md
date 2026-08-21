@@ -4,7 +4,7 @@
 CareerLens AI is a full-stack web application that analyzes PDF resumes against job descriptions and provides actionable career insights.
 
 
-## Live Demo
+## Live
 
 
 https://careerlens-ai-9emp.onrender.com
