@@ -1,10 +1,34 @@
-Project name:
-CareerLens AI — Intelligent Resume & Job Fit Analyzer
+# CareerLens AI — Intelligent Resume & Job Fit Analyzer
 
-Project purpose:
-CareerLens AI is a full-stack web application that analyzes a candidate's PDF resume against a target job description. It extracts resume text, evaluates skill and keyword alignment, calculates an ATS compatibility score, identifies matched and missing skills, provides improvement recommendations, recommends suitable job roles, and generates personalized interview questions.
 
-Tech stack:
+CareerLens AI is a full-stack web application that analyzes PDF resumes against job descriptions and provides actionable career insights.
+
+
+## Live Demo
+
+
+https://careerlens-ai-9emp.onrender.com
+
+
+## Features
+
+
+- PDF resume upload and text extraction
+- Dynamic ATS compatibility scoring
+- Resume-to-job-description matching
+- Matched and missing skill detection
+- Keyword alignment analysis
+- Experience and project relevance analysis
+- Resume improvement recommendations
+- Job role recommendations
+- Personalized interview questions
+- Responsive web interface
+- Public cloud deployment
+
+
+## Tech Stack
+
+
 - Python
 - Flask
 - PyMuPDF
@@ -16,106 +40,62 @@ Tech stack:
 - Git
 - GitHub
 
-Current capabilities:
-- PDF resume upload
-- PDF text extraction using PyMuPDF
-- Job description input
-- Dynamic ATS compatibility scoring
-- Skill matching
-- Missing skill detection
-- Keyword matching
-- Experience relevance analysis
-- Project relevance analysis
-- Automated resume improvement recommendations
-- Job-role recommendations
-- Personalized interview questions
-- Responsive web interface
-- Production deployment using Flask, Gunicorn, and Render
 
-The system evaluates 40+ technical and professional skills and uses a multi-factor analysis across:
-1. Skills Match
-2. Keyword Match
-3. Experience Relevance
-4. Project Relevance
+## How It Works
 
-It provides recommendations for roles including:
-- Backend Developer
-- Python Developer
-- Software Engineer
-- Frontend Developer
-- Data Analyst
-- Machine Learning Engineer
 
-The application is publicly deployed at:
-https://careerlens-ai-9emp.onrender.com
-
-Create the README with the following sections:
-
-1. Project title
-2. Professional project overview
-3. Live Demo
-4. Key Features
-5. Technology Stack
-6. How the Application Works
-7. ATS Analysis Engine
-8. Job Role Recommendations
-9. Interview Preparation
-10. Project Architecture / Workflow
-11. Project Structure
-12. Local Installation and Setup
-13. Running the Application
-14. Deployment
-15. Security
-16. Future Improvements
-17. Author
-
-Use a professional software-engineering tone suitable for a resume, internship application, and technical recruiter.
-
-Do not use emojis.
-
-Do not make exaggerated claims.
-
-Do not claim that the application uses OpenAI, ChatGPT, LLMs, machine learning models, embeddings, or generative AI because the current implementation does not use an external AI API.
-
-Instead, describe the current system accurately as an intelligent/rule-based resume and job-matching engine.
-
-Highlight measurable technical details such as:
-- 40+ skills evaluated
-- 4-factor resume/job analysis
-- 6+ recommended job roles
-- 10 personalized interview questions
-
-Include a clean workflow diagram using Markdown text:
-
+```text
 Resume PDF
-↓
+    ↓
 PDF Text Extraction
-↓
+    ↓
 Resume & Job Description Analysis
-↓
-Skill and Keyword Matching
-↓
+    ↓
+Skill & Keyword Matching
+    ↓
 ATS Score Calculation
-↓
+    ↓
 Skill Gap Detection
-↓
-Role Recommendations
-↓
+    ↓
+Job Role Recommendations
+    ↓
+Interview Preparation
+ATS Analysis
+
+CareerLens evaluates multiple aspects of a resume:
+
+Metric	Description
+Skills Match	Compares required and available skills
+Keyword Match	Measures relevant keyword alignment
+Experience	Evaluates relevant experience
+Projects	Identifies relevant project evidence
+ATS Score	Combines multiple matching signals
+
+The system evaluates 40+ technical and professional skills.
+
+Job Role Recommendations
+
+The application recommends suitable roles based on detected skills and job requirements, including:
+
+Backend Developer
+Python Developer
+Software Engineer
+Frontend Developer
+Data Analyst
+Machine Learning Engineer
 Interview Preparation
 
-Include a professional project structure based on:
+CareerLens generates role-relevant interview questions based on the technologies and requirements detected in the target job description.
 
+Project Structure
 CareerLens-AI/
 ├── main.py
 ├── index.html
 ├── style.css
 ├── script.js
 ├── requirements.txt
-├── .gitignore
-└── uploads/
-
-For local setup, include:
-
+└── .gitignore
+Local Setup
 git clone https://github.com/YOUR_USERNAME/CareerLens-AI.git
 cd CareerLens-AI
 python -m venv venv
@@ -123,28 +103,24 @@ venv\Scripts\activate
 pip install -r requirements.txt
 python main.py
 
-Then show:
+Open http://127.0.0.1:5000 in your browser.
 
-http://127.0.0.1:5000
+Deployment
 
-For production deployment, mention:
+The application is deployed using Flask, Gunicorn, and Render.
+
+Production start command:
 
 gunicorn main:app
+Future Improvements
+Semantic similarity using NLP
+LLM-powered resume feedback
+Advanced resume section analysis
+Job description summarization
+Downloadable analysis reports
+User authentication and analysis history
+Author
 
-and Render deployment.
-
-Include a concise table describing:
-- Skills Match
-- Keyword Match
-- Experience Relevance
-- Project Relevance
-- Overall ATS Score
-
-Make the README visually clean and easy to scan. Use appropriate Markdown headings, tables, code blocks, and bullet points.
-
-End with:
-
-Author:
 Deepti Gaur
 
-The README should make the project look like a serious independently developed full-stack software project while remaining technically accurate.
+CareerLens AI demonstrates practical experience in Python backend development, PDF processing, resume-job matching, algorithmic scoring, frontend development, and cloud deployment.
