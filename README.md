@@ -1,5 +1,3 @@
-Create a highly professional, recruiter-ready README.md for my project.
-
 Project name:
 CareerLens AI — Intelligent Resume & Job Fit Analyzer
 
